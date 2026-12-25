@@ -27,6 +27,6 @@ file(GLOB_RECURSE SOURCES CONFIGURE_DEPENDS
 
 add_library(${PROJECT_NAME} SHARED ${SOURCES})
 target_compile_features(${PROJECT_NAME} PRIVATE cxx_std_23)
-target_link_libraries(${PROJECT_NAME} PRIVATE libGDR)
+target_link_libraries(${PROJECT_NAME} libGDR)
 
 setup_geode_mod(${PROJECT_NAME})
